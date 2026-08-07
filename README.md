@@ -1,10 +1,10 @@
 # Reality IR
 
-> A typed, law-governed epistemic contract for turning heterogeneous sources into bounded evidence, governed judgment, institutional memory, and—when justified—executable inquiry.
+> A typed, law governed epistemic contract for turning heterogeneous sources into bounded evidence, governed judgment, institutional memory, and—when justified—executable inquiry.
 
 Reality IR sits at the centre of the Reality Compiler, but it is not the whole system.
 
-**Reality Compiler** is the source-first research workbench. **Reality IR** is the durable representation through which claims, observations, uncertainty, verdicts, beliefs, capabilities, and actions remain distinct, traceable, and governable.
+**Reality Compiler** is the source first research workbench. **Reality IR** is the durable representation through which claims, observations, uncertainty, verdicts, beliefs, capabilities, and actions remain distinct, traceable, and governable.
 
 The implementation is deterministic where authority changes state. AI may interpret a source, propose structure, identify candidate evidence, or recommend a next action. It may not create evidence, issue its own RealityVerdict, change belief, authorize capability, or trigger execution.
 
